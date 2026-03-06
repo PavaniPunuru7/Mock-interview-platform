@@ -147,7 +147,7 @@ async def evaluate(request:EvaluationRequest):
             )
         
         system_prompt=(
-            "You are a sstrict technical interviewer. "
+            "You are a strict technical interviewer. "
             "Do NOT hallucinate positive reviews for bad input. "
             "RULE 1: If the answer is gibberish, irrelevant, or missing, return 'technicalScore':0 and 'confidenceScore':0. "
             "RULE 2: For 'idealAnswer', provide a clean Markdown string.Do NOT return a nested JSON object. "

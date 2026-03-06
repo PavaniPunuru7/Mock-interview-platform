@@ -36,7 +36,9 @@ const Header = () => {
             <Link to="/profile" className={`text-sm font-bold uppercase tracking-widest transition-all ${isActive('/profile') ? 'text-teal-400 border-b-2 border-teal-500' : 'text-slate-400 hover:text-white border-b-2 border-transparent'}`}>Profile</Link>
             <div className="flex items-center space-x-2 bg-slate-800/50 px-4 py-1.5 rounded-full border border-slate-700">
               <div className="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
-              <span className="text-xs font-bold text-slate-300 uppercase">{user.name.split(' ')[0]}</span>
+              <span className="text-xs font-bold text-slate-300 uppercase">
+  {user?.name?.split(' ')[0] || "User"}
+</span>
             </div>
             <button onClick={onLogout} className="bg-rose-600 hover:bg-rose-700 text-white text-xs font-black uppercase tracking-widest py-2.5 px-5 rounded-xl transition duration-300 shadow-lg active:scale-95">Logout</button>
 
