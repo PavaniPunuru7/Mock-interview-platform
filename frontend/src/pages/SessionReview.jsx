@@ -97,8 +97,8 @@ function SessionReview() {
             {/* --- Header --- */}
             <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 border-b border-slate-100 pb-6 sm:pb-10">
                 <div>
-                    <span className="text-teal-600 font-black uppercase tracking-[0.2em] text-[10px]">Assessment Complete</span>
-                    <h1 className="text-3xl sm:text-5xl font-black text-slate-900 tracking-tight mt-2 uppercase">
+                    <span className="text-white font-white uppercase tracking-[0.2em] text-[10px]">Assessment Complete</span>
+                    <h1 className="text-3xl sm:text-5xl font-white text-white tracking-tight mt-2 uppercase">
                         {role} <span className="text-slate-300 font-medium lowercase block sm:inline">({level})</span>
                     </h1>
                 </div>
