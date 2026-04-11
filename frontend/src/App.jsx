@@ -7,6 +7,7 @@ import Login from './pages/Login';
 import Register from './pages/Register';
 import PrivateRoute from './components/PrivateRoute';
 import Dashboard from './pages/Dashboard';
+import About from './pages/About';
 import Profile from './pages/Profile';
 import InterviewRunner from './pages/InterviewRunner';
 import SessionReview from './pages/SessionReview';
@@ -23,6 +24,7 @@ const App = () => {
           <Route path='/register' element={<Register />} />
           <Route path='/' element={<PrivateRoute />}>
             <Route path='/' element={<Dashboard />} />
+            <Route path='/about' element={<About />}/>
             <Route path='/profile' element={<Profile />} />
             <Route path='/interview/:sessionId' element={<InterviewRunner />} />
             <Route path="/review/:sessionId" element={<SessionReview />} />

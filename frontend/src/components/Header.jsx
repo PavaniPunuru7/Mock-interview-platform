@@ -47,7 +47,16 @@ Interviewer
 {user ? (
 
 <>
-
+<Link
+to="/about"
+className={`text-sm font-bold uppercase tracking-widest transition-all ${
+isActive('/about')
+? 'text-blue-400 border-b-2 border-blue-400'
+: 'text-white-400 hover:text-blue-400 border-b-2 border-transparent'
+}`}
+>
+About
+</Link>
 <Link
 to="/"
 className={`text-sm font-bold uppercase tracking-widest transition-all ${
